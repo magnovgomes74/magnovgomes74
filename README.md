@@ -19,10 +19,11 @@ Tenho direcionado meus estudos ao desenvolvimento de software, criando projetos 
 
 Desenvolvimento de projetos práticos para aplicar conhecimentos e construir experiência:
 
-- **Agência Magno Viagens:** aplicação desenvolvida na plataforma Salesforce.
-- **Agenda Online:** aplicação para gerenciamento de contatos e compromissos.
-- **Sistema Escolar:** projeto Full Stack.
-- **API REST:** desenvolvimento de serviços utilizando Node.js e MariaDB.
+- **Agência Magno Viagens:** aplicação CRM desenvolvida na plataforma Salesforce (objetos customizados, regras de validação e Flows).
+- **Sistema Escolar:** aplicação Full Stack em React e Node.js — [Repositório](https://github.com/fullstack-js-ts/ProjEscola) | [Online](https://escola.magnovgomes.me)
+- **API REST Escolar:** serviços back-end com Node.js, Express, Sequelize e MariaDB — [Repositório](https://github.com/fullstack-js-ts/api-escola) | [API](https://api.magnovgomes.me)
+- **Agenda Online:** aplicação para gerenciamento de contatos e compromissos — [Repositório](https://github.com/fullstack-js-ts/ProjAgenda-MV-Linux) | [Online](https://agenda.magnovgomes.me)
+- **Landing Page Institucional:** página responsiva desenvolvida em HTML5 semântico e CSS3 moderno — [Repositório](https://github.com/fullstack-js-ts/landing-page-html-css) | [Online](https://magnovgomes-my-first-website.netlify.app/)
 
 ### Formação
 
@@ -35,7 +36,8 @@ Desenvolvimento de projetos práticos para aplicar conhecimentos e construir exp
 - **Portfólio:** [magnovgomes.me](https://magnovgomes.me)
 - **LinkedIn:** [linkedin.com/in/claudemagno-vargas-gomes](https://www.linkedin.com/in/claudemagno-vargas-gomes)
 - **GitHub:** [github.com/magnovgomes74](https://github.com/magnovgomes74)
+- **Organização Full Stack:** [github.com/fullstack-js-ts](https://github.com/fullstack-js-ts)
 
 ---
 
-*Em constante aprendizado e desenvolvimento de projetos na área de Tecnologia da Informação.*
+_Em constante aprendizado e desenvolvimento de projetos na área de Tecnologia da Informação._
