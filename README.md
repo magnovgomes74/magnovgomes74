@@ -23,7 +23,7 @@ Desenvolvimento de projetos práticos para aplicar conhecimentos e construir exp
 - **Sistema Escolar:** aplicação Full Stack em React e Node.js — [Repositório](https://github.com/fullstack-js-ts/ProjEscola) | [Online](https://escola.magnovgomes.me)
 - **API REST Escolar:** serviços back-end com Node.js, Express, Sequelize e MariaDB — [Repositório](https://github.com/fullstack-js-ts/api-escola) | [API](https://api.magnovgomes.me)
 - **Agenda Online:** aplicação para gerenciamento de contatos e compromissos — [Repositório](https://github.com/fullstack-js-ts/ProjAgenda-MV-Linux) | [Online](https://agenda.magnovgomes.me)
-- **Landing Page Institucional:** página responsiva desenvolvida em HTML5 semântico e CSS3 moderno — [Repositório](https://github.com/fullstack-js-ts/landing-page-html-css) | [Online](https://magnovgomes-my-first-website.netlify.app/)
+- **Landing Page Institucional:** página responsiva desenvolvida em HTML5 semântico e CSS3 moderno — [Repositório](https://github.com/fullstack-js-ts/landing-page-html-css) | [Online](https://magnovgomes-landing.netlify.app/)
 
 ### Formação
 
